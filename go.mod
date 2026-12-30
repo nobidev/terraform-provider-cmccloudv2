@@ -1,6 +1,6 @@
 module github.com/cmc-cloud/terraform-provider-cmccloudv2
 
-go 1.22
+go 1.25
 
 // run: go get -d github.com/cmc-cloud/gocmcapiv2@55d4b02 to get correct lastest version, 55d4b02 = last hash github commit
 // github.com/cmc-cloud/gocmcapiv2 v1.25.11 // v0.0.0-20251128025429-55d4b02b65d3
@@ -21,7 +21,7 @@ require (
 	github.com/googleapis/enterprise-certificate-proxy v0.3.2 // indirect
 	github.com/huandu/xstrings v1.3.3 // indirect
 	github.com/imdario/mergo v0.3.15 // indirect
-	github.com/klauspost/compress v1.11.2 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/vmihailenco/msgpack/v5 v5.4.1 // indirect
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.47.0 // indirect
